@@ -135,6 +135,8 @@ The judges are appointed by the LWV of Pullman (Whitman County).  The judges eva
 
 [Pullman Art Competition for Youth Prompts Valued Talk About Civics](https://lwvwa.org/The-Evergreen-Voter/13593698?emci=a6ade43c-2501-f111-832f-000d3a1f0e4c&emdi=ada4698b-bc02-f111-832f-000d3a1f0e4c&ceid=11176177)- an article in the LWV of Washington NewsLetter  - The Evergreen Voter, Feb 3, 2026
 
+ -->
+
 ## Past Competitions
 
 [2026 Visual Arts Competition](https://lwvpullman.org/docs/art%20competition/civics%20education/Visual_Arts_Competition_26/) 90% Happens Locally
@@ -150,7 +152,6 @@ The judges are appointed by the LWV of Pullman (Whitman County).  The judges eva
 Please email if you have any questions.
 [lwvpullmanvacc@gmail.com](mailto:lwvpullmanvacc@gmail.com)
 
- -->
 
 Copyright LWV of Pullman
 
