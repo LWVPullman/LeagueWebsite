@@ -6,7 +6,7 @@ header:
     provider: youtube
 categories:
   - board meeting
-  - Cookie Exchangeg
+  - Cookie Exchange
 tags:
   - Board meeting meeting
   - cookie exchange
