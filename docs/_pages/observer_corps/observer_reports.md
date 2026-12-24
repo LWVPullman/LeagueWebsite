@@ -193,6 +193,8 @@ If you're an observer and need a copy of the form, [click here](https://lwvpullm
 * [Whitman County Planning Commission Observer Report 2026-10-07](https://lwvpullman.org/assets/PDFs/ObserverCorpReports/ObsWCPC-2026-10-07-Pub.pdf)
 * [Whitman County Planning Commission Observer Report 2026-10-21](https://lwvpullman.org/assets/PDFs/ObserverCorpReports/ObsWCPC-2026-10-21-Pub.pdf)
 * [Whitman County Planning Commission Observer Report 2026-11-04](https://lwvpullman.org/assets/PDFs/ObserverCorpReports/ObsWCPC-2026-11-04-Pub.pdf)
+* [Whitman County Planning Commission Observer Report 2026-12-02](https://lwvpullman.org/assets/PDFs/ObserverCorpReports/ObsWCPC-2026-12-02-Pub.pdf)
+* [Whitman County Planning Commission Observer Report 2026-12-16](https://lwvpullman.org/assets/PDFs/ObserverCorpReports/ObsWCPC-2026-12-16-Pub.pdf)
 
 ## Port of Whitman County Commissioners
 
